@@ -1,0 +1,4 @@
+/bicep/*       @EvolutionFunding/dsg-evo-development-architecture @EvolutionFunding/evo-staff-engineers
+**/host.json   @EvolutionFunding/dsg-evo-development-architecture @EvolutionFunding/evo-staff-engineers
+/docs/spec/    @EvolutionFunding/dsg-evo-development-architecture @EvolutionFunding/evo-staff-engineers
+/.github/      @EvolutionFunding/dsg-evo-development-architecture @EvolutionFunding/evo-staff-engineers
